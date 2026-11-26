@@ -469,10 +469,11 @@
 </head>
 <body>
 
-    <!-- مشغل أغنية الأفراح (ارفع ملف الأغنية باسم afrah.mp3 بجانب index.html على GitHub أو ضع رابط الأغنية المباشر داخل src) -->
+    <!-- المقطوعة المرفقة: احفظها باسم afrah.mp3 (أو afrah.wav / afrah.ogg) بجانب index.html على GitHub -->
     <audio id="afrahSong" loop preload="auto">
-    <source src="ALAA.mp3" type="audio/mpeg">
-
+        <source src="afrah.mp3" type="audio/mpeg">
+        <source src="afrah.wav" type="audio/wav">
+        <source src="afrah.ogg" type="audio/ogg">
     </audio>
 
     <!-- شاشة المغلف التفاعلي -->
@@ -491,11 +492,11 @@
         </div>
     </div>
 
-    <!-- شارة أغنية الأفراح -->
-    <div class="song-badge" id="songBadge">🎵 أغنية أفراح</div>
+    <!-- شارة المقطوعة المضافة -->
+    <div class="song-badge" id="songBadge">🎵 موسيقى أفراح</div>
 
-    <!-- زر التحكم بأغنية الأفراح -->
-    <button class="audio-toggle" id="audioBtn" onclick="toggleAudio()" title="تشغيل / إيقاف أغنية الأفراح">🔊</button>
+    <!-- زر التحكم بالصوت -->
+    <button class="audio-toggle" id="audioBtn" onclick="toggleAudio()" title="تشغيل / إيقاف الصوت">🔊</button>
 
     <!-- بطاقة الدعوة -->
     <main class="card-container" id="invitation-card">
@@ -569,7 +570,7 @@
         const eventDate = new Date("2026-11-30T16:00:00+02:00").getTime();
         const songEl = document.getElementById('afrahSong');
 
-        // فتح المغلف وتشغيل أغنية الأفراح
+        // فتح المغلف وتشغيل المقطوعة المرفقة
         function openInvitation() {
             const envelope = document.getElementById('envelope');
             const screen = document.getElementById('envelope-screen');
